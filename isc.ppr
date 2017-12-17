@@ -1,0 +1,59 @@
+[Config]
+Compilator.SaveAll=0
+Compilator.Capture=0
+Compilator.HideOutput=0
+Compilator.ProgSaveAll=0
+Compilator.ProgRunSelection=0
+Compilator.LogType=0
+DefaultDir=D:\Tasks\Xampp\htdocs\MicroVC\isc
+DefaultCPIndex=0
+LogtoEnd=1
+DontOpen=0
+AbsolutePath=0
+FileFormat=0
+ProjectFilesOnly=0
+HTServer=localhost
+Extensions=*.*
+[Project tree]
+isc
+	+isc
+		+app
+			+pages
+				app\pages\activities.php
+				app\pages\activity-data.php
+				app\pages\contact.php
+				app\pages\contact-form.php
+				app\pages\gallery.php
+				app\pages\home.php
+				app\pages\location.php
+				app\pages\about.php
+				app\pages\services.php
+				app\pages\our policy.php
+			+templates
+				+default
+					app\templates\default\footer.php
+					app\templates\default\header.php
+			+views
+				app\views\edit.php
+				app\views\edit-index.php
+				app\views\page.php
+			app\actions.php
+			app\config.php
+			app\functions.io.php
+			app\functions.nav.php
+			app\mailus.php
+		+css
+			css\header.jpg
+			css\header-bg.jpg
+			css\nav.png
+			css\nav-sel.png
+			css\styles.css
+		-js
+			js\contact.js
+			js\gallery.js
+			js\jquery.min.js
+		.htaccess
+		index.php
+[Open project files]
+[Selected Project Files]
+Main=
