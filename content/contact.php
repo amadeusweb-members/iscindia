@@ -1,10 +1,12 @@
 <?php
+/*
 if (isset($contactForm))
   include 'contact-form.php';
 else if (isset($contactDone))
   echo '<div id="thanks">Thank you for your enquiry, <br />We will get in touch with you very soon.</div><hr />';
 else
   link_r(site_url('contact/form', 1), 'Fill our Contact Form', 0, 'class="action-link"');
+*/
 ?>
   <p class="head head-b">Contact</p>
 <div id="content" class="span9">
@@ -60,6 +62,7 @@ NO.102G/9A, 8th Street, Kurinchi Nagar,<br>
 Tuticorin - 628 002<br>
 Mobile: +91 91766 83501<br>
 E-mail : <a href="mailto:ramesh@iscindia.net" target="_blank">ramesh@iscindia.net</a> / <a href="mailto:raja@iscindia.net" target="_blank">raja@iscindia.net</a>
+<br /><br />
 </div>
 </div>
 <div class="box">
@@ -70,6 +73,7 @@ Fax : 044 - 4203 3501<br>
 E-mail : <a href="mailto:bala@iscindia.net" target="_blank">bala@iscindia.net</a><br>
 Mobile : +91 98407 72501<br>
 Skype : bala0171
+<br /><br /><br />
 </div>
 </div>
 <div class="box">

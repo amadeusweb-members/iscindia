@@ -3,6 +3,7 @@
 </IfModule>
 
 <IfModule mod_rewrite.c>
-RewriteCond $1 !^(index\.php|old|img|favicon\.ico|css|js|apple-touch-icon\.png|robots\.txt|email)
-RewriteRule ^(.*)$ index.php/?action=$1 [L]
+RewriteCond $1 !^(index\.php|assets)
+RewriteCond %{REQUEST_URI} !\.(pdf|mp4|mp3|jpg|png|txt)$
+RewriteRule ^(.*)$ index.php/?%{QUERY_STRING}&node=$1 [L]
 </IfModule>
