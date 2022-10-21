@@ -4,6 +4,11 @@ body { cursor: default; line-height: 1.5em; background-color: #F2E4C0; }
 
 #content { padding: 30px; }
 
+.above-header-content { margin: 150px 0 0 0;  }
+@media screen and (max-width: 994px) { /* responsive snap */
+	.above-header-content { margin: 70px 0 0 0; }
+}
+
 /* For printing */
 div.center { text-align: center; }
 .printonly { display: none; }
@@ -23,7 +28,7 @@ div.center { text-align: center; }
 .box h4 { background-color: #3e9686; color: #fff; margin-bottom: 0px!important; 
   text-align: center; font-size: 14pt; padding: 5px; font-weight: normal;
   -moz-border-radius: 8px; -webkit-border-radius: 8px; border-radius: 8px; letter-spacing: 3px; }
-.box-main { padding-left: 10px; margin-left: 250px; }
+.box-main { padding: 10px; }
 .box .inner { margin: 0 15px 0 15px; border: 1px #cee solid; border-top: none; background-color: #fff; padding: 10px;
   -moz-border-radius: 0px 0px 15px 15px; -webkit-border-radius: 0px 0px 15px 15px; border-radius: 0px 0px 15px 15px; }
 .boxacc { width: 290px; text-align: justify; } .boxacc h2 { margin-top: 0; /* else #home affects */ }

@@ -11,15 +11,17 @@ bootstrap(array(
 	'contact_mobile' => 'tel:+91-444246460',
 	'contact_email' => 'mailto:bala@iscindia.net?subject=enquiry regarding shipping',
 
-	'version' => [ 'id' => '1', 'date' => '13 Jun 2022' ],
+	'version' => [ 'id' => '2', 'date' => '21 Oct 2022' ],
 
-	'start_year' => '1909',
-	'theme' => 'cv-modern-blog',
+	'theme' => 'biz-land',
 	'folder' => 'content/',
 	'styles' => ['styles'],
+	'social' => [],
 
-	'url' => am_var('live') ? ($local ? 'http://localhost/iscindia-live/' : '//iscindia.net/')
-		: ($local ? 'http://localhost/iscindia/' : '//qa2.iscindia.net/'),
+	'email' => 'bala@iscindia.net',
+	'phone' => '+91-44-42646460',
+	'address' => 'First Floor,<br />Door no #106, Moore Street<br />Mannadi, Chennai - 600 001.',
+	'url' => $local ? 'http://localhost/iscindia/' : '//iscindia.amadeusweb.com/',
 	'path' => SITEPATH,
 ));
 
