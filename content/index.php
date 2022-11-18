@@ -1,4 +1,21 @@
-<div id="slideshow" class="center" style="height: 300px; overflow: hidden;">
+<?php $home = get_sheet('home'); ?>
+
+<?php foreach ($home->sections['hero'] as $item) {?>
+<!-- ======= Hero Section ======= -->
+  <section id="hero" class="d-flex align-items-center<?php echo uses('custom-image-background') ? ' custom-image-background' : ''; ?>">
+    <div class="container" data-aos="zoom-out" data-aos-delay="100">
+      <h1><?php item_r('title', $item); ?></h1>
+      <h2><?php item_r('content', $item); ?></h2>
+      <div class="d-flex">
+        <a href="<?php item_r('link', $item); ?>" target="_blank" class="btn-get-started scrollto"><?php item_r('linkText', $item); ?></a>
+        <!--<a href="<?php item_r('link2', $item); ?>" class="venobox btn-watch-video" data-vbtype="video" data-autoplay="true"><?php item_r('link2Text', $item); ?> <i class="icofont-play-alt-2"></i></a>-->
+      </div>
+    </div>
+  </section><!-- End Hero --><?php } ?>
+
+<hr />
+
+<div id="slideshow11" class="center">
     <div><img src="assets/slides/home5.jpg" alt="home 5" /></div>
     <div><img src="assets/slides/home7.jpg" alt="home 7" /></div>
     <div><img src="assets/slides/home8.jpg" alt="home 8" /></div>

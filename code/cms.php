@@ -16,7 +16,10 @@ bootstrap(array(
 	'theme' => 'biz-land',
 	'folder' => 'content/',
 	'styles' => ['styles'],
-	'social' => [],
+	'scripts' => ['content'],
+	'social' => [
+		[ 'type' => 'linkedin', 'link' => 'https://www.linkedin.com/in/rahul-jagtiani-6b856b19/' ],
+	],
 
 	'email' => 'bala@iscindia.net',
 	'phone' => '+91-44-42646460',
