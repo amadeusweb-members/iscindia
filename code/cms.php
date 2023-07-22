@@ -11,7 +11,7 @@ bootstrap(array(
 	'contact_mobile' => 'tel:+91-444246460',
 	'contact_email' => 'mailto:bala@iscindia.net?subject=enquiry regarding shipping',
 
-	'version' => [ 'id' => '2', 'date' => '21 Oct 2022' ],
+	'version' => [ 'id' => '3', 'date' => '3 Dec 2022' ],
 
 	'theme' => 'biz-land',
 	'folder' => 'content/',
