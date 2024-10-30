@@ -9,9 +9,9 @@ bootstrap(array(
 	'safeName' => 'iscindia',
 	'byline' => 'Synonymous with Quality and Speed',
 	'contact_mobile' => 'tel:+91-444246460',
-	'contact_email' => 'mailto:bala@iscindia.net?subject=enquiry regarding shipping',
+	'contact_email' => 'mailto:bala@iscindia.net?subject=enquiry+regarding+shipping',
 
-	'version' => [ 'id' => '3', 'date' => '3 Dec 2022' ],
+	'version' => [ 'id' => '3.1', 'date' => '30 Oct 2024' ],
 
 	'theme' => 'biz-land',
 	'folder' => 'content/',
@@ -27,8 +27,9 @@ bootstrap(array(
 	'email' => 'bala@iscindia.net',
 	'phone' => '+91-44-42646460',
 	'address' => 'First Floor,<br />Door no #106, Moore Street<br />Mannadi, Chennai - 600 001.',
-	'url' => $local ? 'http://localhost/iscindia/' : 'https://iscindia.net/',
+	'url' => $local ? 'http://localhost/businesses/iscindia/' : 'https://iscindia.net/',
 	'path' => SITEPATH,
+	'no-local-stats' => true,
 ));
 
 render();
