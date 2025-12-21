@@ -1,14 +1,14 @@
-<?php $home = get_sheet('home'); ?>
+<?php $home = getSheet('home'); ?>
 
-<?php foreach ($home->sections['hero'] as $item) {?>
+<?php foreach ($home->group['hero'] as $item) {?>
 <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex align-items-center<?php echo uses('custom-image-background') ? ' custom-image-background' : ''; ?>">
-    <div class="container" data-aos="zoom-out" data-aos-delay="100">
-      <h1><?php item_r('title', $item); ?></h1>
-      <h2><?php item_r('content', $item); ?></h2>
+  <section id="hero" class="d-flex align-items-center">
+    <div class="container" data-aos="zoom-out" data-aos-delay="100">	
+      <h1><?php $home->getValue($item, 'title'); ?></h1>
+      <h2><?php $home->getValue($item, 'content'); ?></h2>
       <div class="d-flex">
-        <a href="<?php item_r('link', $item); ?>" target="_blank" class="btn-get-started scrollto"><?php item_r('linkText', $item); ?></a>
-        <!--<a href="<?php item_r('link2', $item); ?>" class="venobox btn-watch-video" data-vbtype="video" data-autoplay="true"><?php item_r('link2Text', $item); ?> <i class="icofont-play-alt-2"></i></a>-->
+        <a href="<?php $home->getValue($item, 'link'); ?>" target="_blank" class="btn-get-started scrollto"><?php $home->getValue($item, 'linkText'); ?></a>
+        <!--<a href="<?php $home->getValue($item, 'link2'); ?>" class="venobox btn-watch-video" data-vbtype="video" data-autoplay="true"><?php $home->getValue($item, 'link2Text'); ?> <i class="icofont-play-alt-2"></i></a>-->
       </div>
     </div>
   </section><!-- End Hero --><?php } ?>

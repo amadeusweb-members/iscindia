@@ -1,3 +1,5 @@
+if (typeof($) == 'undefined') $ = jQuery.noConflict();
+
 $(document).ready(function() {
   // http://snook.ca/archives/javascript/simplest-jquery-slideshow
   // http://css-tricks.com/snippets/jquery/simple-auto-playing-slideshow/
