@@ -6,16 +6,22 @@ variables([
 	],
 ]);
 
-add3pScript('https://code.jquery.com/jquery-3.7.1.slim.min.js');
-add3pScript('https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js');
 addStyle('styles');
-addScript('content');
 
 function before_file() {
-	echo '<hr class="above-header-content" />' . NEWLINE;
-	echo '<div id="content" class="container">';
+	echo '<div id="content" class="container pt-4">';
+	echo '<div class="text-center p-2">' . getSnippet('contact') . '</div><hr class="w-75 m-auto" />';
 }
 
 function after_file() {
 	echo '</div>' . NEWLINES2;
+}
+
+function enrichThemeVars($vars, $what) {
+	if ($what == 'header') {
+		if (nodeIs(SITEHOME))
+			$vars['optional-slider'] = returnLines(SITEPATH . '/data/snippets/parallax-slider.html');
+	}
+
+	return $vars;
 }

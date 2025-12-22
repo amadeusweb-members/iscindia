@@ -1,8 +1,10 @@
+<!--no-p-tags-->
+
 ## Contact
 
 > Our air and ocean freight forwarding services bring those parts together to make managing your supply chain more simple. Such as shipment booking, carrier routing, tariffs, and customs requirements - that cut into precious time and resources that can be better spent on your core business.
 
-</div>
+[spacer]Offices (Chennai)[/spacer]</div>
 
 ALLARTICLES
 
@@ -38,7 +40,12 @@ Telefax :044 - 4511 6161<br>
 E-mail : <a href="mailto:acc@iscindia.net" target="_blank">acc@iscindia.net</a><br>
 Mobile : +91 91766 83502 / +91 91766 83506
 
-ARTICLE-CLOSE ARTICLE-3COL-BOX
+ARTICLE-CLOSE
+
+[spacer]Branches[/spacer]</div>
+
+ALLARTICLES
+ARTICLE-3COL-BOX
 
 ## Bangalore Branch Office
 
@@ -57,7 +64,12 @@ Tuticorin - 628 002<br>
 Mobile: +91 98407 72501<br>
 E-mail : <a href="mailto:bala@iscindia.net" target="_blank">bala@iscindia.net</a>
 
-ARTICLE-CLOSE ARTICLE-3COL-BOX
+ARTICLE-CLOSE
+
+[spacer]Management[/spacer]</div>
+
+ALLARTICLES
+ARTICLE-3COL-BOX
 
 ## A.Balasubramanian-CEO
 
