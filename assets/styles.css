@@ -3,7 +3,7 @@
 body { cursor: default; line-height: 1.5em; background-color: #F2E4C0; }
 
 #content .content-box h2 { border: royalblue 1px solid; border-radius: 12px; padding: 15px; }
-#content .content-box h2:not(.grid-inner h2) { display: inline-block; }
+#content .content-box h2:not(.grid-inner h2) { display: block; }
 #content, #content h2 { color: royalblue; }
 #content { font-size: 125%; line-height: 1.2; }
 #content blockquote { background-color: var(--amadeus-h2-bgd, #eef); border-radius: 8px; border-width: 10px; }
@@ -11,11 +11,12 @@ body { cursor: default; line-height: 1.5em; background-color: #F2E4C0; }
 .portfolio-item { margin-bottom: 30px; }
 .portfolio-item .content-box { height: 100%; }
 
-#footer .btn-secondary { --bs-btn-bg: #97a3ae; }
-#footer .btn-info { --bs-btn-bg: #9edae6; }
-#footer { --bs-success-rgb: 184, 231, 184; --bs-danger-rgb: 231, 184, 184; }
-.btn-has-icon { font-family: var(--bs-btn-font-family); letter-spacing: 1px; color: #fff; font-weight: normal; }
-#footer .btn-has-icon { color: #000!important; font-weight: bold; }
+.btn-secondary { --bs-btn-bg: #97a3ae; }
+.btn-info { --bs-btn-bg: #9edae6; }
+.btn-success { --bs-btn-bg: #b8e7b8; }
+.btn-danger { --bs-btn-bg: #e7b8b8; }
+.btn-has-icon { letter-spacing: 1px; color: #fff; }
+#footer .btn-has-icon, .slider-links a, #footer-social a { color: #000!important; font-weight: bold; }
 
 /* For printing */
 div.center { text-align: center; }

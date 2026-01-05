@@ -1,6 +1,6 @@
 ## About Us
 
-ISC is part of a group previously headed by the Late Mr.Ramesh S. Jagtiani (Managing Director) who had been in the industry for nearly 4 decades. We have a staff strength of over 50 personnel.
+ISC is part of a group previously headed by the Late Mr.Ramesh S. Jagtiani (Managing Director) who had been in the industry for nearly 2 decades. We have a staff strength of over 50 personnel.
 
 ISC has earned the trust of several major customers over the years. This includes such multinationals as Toshiba - Erbis Engineering Co Ltd, Japan, Grundfos Pumps, Denmark, EPSON INDIA P LTD, Arkkays National Engg., Kubota Agricultural machinery, Southern Agro, Hiranandani Builders and other Major Indian clients include SPIC group, Sanghar Exports group and the Government Sector.
 

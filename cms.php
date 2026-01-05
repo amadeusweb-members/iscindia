@@ -10,7 +10,7 @@ addStyle('styles');
 
 function before_file() {
 	echo '<div id="content" class="container pt-4">';
-	echo '<div class="text-center p-2">' . getSnippet('contact') . '</div><hr class="w-75 m-auto" />';
+	echo '<div class="text-center p-2">' . getSnippet('contact-inline') . '</div><hr class="w-75 m-auto" />';
 }
 
 function after_file() {
