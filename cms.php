@@ -1,9 +1,9 @@
 <?php
 variables([
 	'flatten-content-menu' => true, //TODO: DO!
-	'social' => [
-		[ 'type' => 'linkedin', 'url' => 'https://www.linkedin.com/in/rahul-jagtiani-6b856b19/', 'name' => 'Rahul LinkedIn' ],
-	],
+	socialBuilder::variableName => socialBuilder::create()
+		->addLinkedIn('in/rahul-jagtiani-6b856b19', 'Rahul on LinkedIn')
+		->getItems()
 ]);
 
 addStyle('styles');
